@@ -1,0 +1,14 @@
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+config.local.js
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
